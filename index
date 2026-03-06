@@ -1,0 +1,94 @@
+```html
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ほろ甘ギャルゲー</title>
+
+<style>
+
+body{
+background:#1e1e1e;
+color:white;
+font-family:sans-serif;
+text-align:center;
+}
+
+#game{
+width:650px;
+margin:auto;
+background:#2c2c2c;
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+#girl{
+width:260px;
+transition:0.3s;
+}
+
+#lovebar{
+height:20px;
+background:#444;
+border-radius:10px;
+margin:10px;
+overflow:hidden;
+}
+
+#love{
+height:100%;
+width:50%;
+background:#ff6fa5;
+transition:0.3s;
+}
+
+button{
+padding:10px 18px;
+margin:5px;
+border:none;
+border-radius:6px;
+background:#ff6fa5;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff3f85;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="game">
+
+<h2>放課後の彼女</h2>
+
+<img id="girl" src="https://i.imgur.com/3ZQ3Z4R.png">
+
+<p id="text">女の子「ねぇ…なにするの？」</p>
+
+<div id="lovebar">
+<div id="love"></div>
+</div>
+
+<div id="buttons">
+
+<button onclick="pat()">頭を撫でる</button>
+<button onclick="pamper()">甘やかす</button>
+<button onclick="water()">水を掛ける</button>
+<button onclick="snack()">お菓子をあげる</button>
+<button onclick="game()">一緒にゲーム</button>
+
+</div>
+
+</div>
+
+<script>
+
+let love = 50
+
+function upd
+```
